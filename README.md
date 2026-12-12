@@ -7,6 +7,21 @@
 
 ---
 
+## Live Demo (temporary)
+
+> **Notice:** This live version runs on the **Ashesi University school server** as part of a course project. It is **temporary** and may go offline at any time, **at most about 3 months** after launch (December 2026), when the course ends and the school server account is closed.
+
+| | Link |
+|---|---|
+| **Storefront** | http://169.239.251.102:442/~kwizera.olivier/ |
+| **Back office (staff only)** | http://169.239.251.102:442/~kwizera.olivier/backoffice.php |
+
+- The back office needs a staff account. Login details are not shared here.
+- The school server uses plain HTTP (no HTTPS), so it is meant for demonstration, not long-term business use.
+- **Future hosting and updates** depend on an agreement between the developer and AU Electronics. Any move to a permanent server or domain will be announced in this README.
+
+---
+
 ## Overview
 AU Electronics is a premier electronics retail brand in Kigali, Rwanda, offering smartphones, laptops, high-performance audio, gaming consoles, smart home devices, and accessories.
 
