@@ -1,0 +1,3 @@
+export const PAGE_SIZE=12;
+export function paginate<T>(items:T[],page:number,size=PAGE_SIZE){const pages=Math.max(1,Math.ceil(items.length/size));const current=Math.min(Math.max(1,Math.floor(page)||1),pages);return {pages,current,items:items.slice((current-1)*size,current*size),from:items.length?(current-1)*size+1:0,to:Math.min(current*size,items.length)};}
+export function pageList(current:number,pages:number):(number|'…')[]{const s=new Set([1,pages,current-1,current,current+1].filter(n=>n>=1&&n<=pages));const out:(number|'…')[]=[];let prev=0;for(const n of [...s].sort((a,b)=>a-b)){if(n-prev>1)out.push('…');out.push(n);prev=n;}return out;}
