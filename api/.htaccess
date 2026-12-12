@@ -1,0 +1,3 @@
+<FilesMatch "^(config\..*|nardopay\.php|db\.php|security\.php|setup_db\.php)$">
+    Require all denied
+</FilesMatch>
