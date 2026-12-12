@@ -89,7 +89,6 @@ function default_site_settings() {
                 'titleHighlight' => "Beyond the\nBest.",
                 'copy' => 'Extraordinary technology. Everyday possibilities. Discover phones, electronics and accessories that move your world forward.',
                 'image' => 'public/assets/clean-hero-phones.jpg',
-                'caption' => 'Flagship Technology Showroom · Kigali, Rwanda',
                 'ctaText' => 'Explore Products',
                 'ctaCategory' => 'all'
             ],
@@ -100,7 +99,6 @@ function default_site_settings() {
                 'titleHighlight' => "Built to\nMove.",
                 'copy' => 'Explore laptops, tablets and Wi-Fi equipment. Contact AU Electronics to confirm availability and warranty terms for a specific item.',
                 'image' => 'public/assets/clean-laptop-scene.jpg',
-                'caption' => 'Pro Workstations & Electronics · KN 48 Street',
                 'ctaText' => 'Explore Laptops',
                 'ctaCategory' => 'laptops'
             ]
@@ -139,7 +137,6 @@ function default_site_settings() {
             'image' => 'public/assets/clean-laptop-scene.jpg',
             'ctaText' => 'Explore Laptops',
             'ctaCategory' => 'laptops',
-            'caption' => 'AU Electronics Workstation Range · Kigali'
         ],
         'campaign' => [
             'kicker' => 'SOMETHING TO LOOK FORWARD TO',

@@ -286,16 +286,6 @@
             border-color: var(--inverse);
         }
 
-        .hero-caption {
-            position: absolute;
-            bottom: 25px;
-            right: 48px;
-            color: #71717A;
-            font-size: 10px;
-            letter-spacing: 0.5px;
-            z-index: 10;
-        }
-
         .hero-bottom {
             position: absolute;
             left: 0;
@@ -883,7 +873,6 @@
             .hero h1 { font-size: 38px; }
             .hero-inner { display: block; }
             .hero-bottom { position: static; margin-top: 32px; }
-            .hero > .hero-caption { display: none; }
             .category-grid { grid-template-columns: 1fr; }
             .product-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
             .showcase-bg-img, .showcase-bg-gradient { display: none; }
@@ -979,7 +968,6 @@
                     titleHighlight: 'Beyond the\nBest.',
                     copy: 'Extraordinary technology. Everyday possibilities. Discover phones, electronics and accessories that move your world forward.',
                     image: 'public/assets/clean-hero-phones.jpg',
-                    caption: 'Flagship Technology Showroom · Kigali, Rwanda',
                     ctaText: 'Explore Products',
                     ctaCategory: 'all'
                 },
@@ -990,7 +978,6 @@
                     titleHighlight: 'Built to\nMove.',
                     copy: 'Explore laptops, tablets and Wi-Fi equipment. Contact AU Electronics to confirm availability and warranty terms for a specific item.',
                     image: 'public/assets/clean-laptop-scene.jpg',
-                    caption: 'Pro Workstations & Electronics · KN 48 Street',
                     ctaText: 'Explore Laptops',
                     ctaCategory: 'laptops'
                 }
@@ -1029,7 +1016,6 @@
                 image: 'public/assets/clean-laptop-scene.jpg',
                 ctaText: 'Explore Laptops',
                 ctaCategory: 'laptops',
-                caption: 'AU Electronics Workstation Range · Kigali'
             },
             campaign: {
                 kicker: 'SOMETHING TO LOOK FORWARD TO',
@@ -1512,7 +1498,6 @@
                                 </button>
                             </div>
                         </div>
-                        <span className="hero-caption">{currentSlide.caption}</span>
                     </section>
 
                     {/* 4. Category Section (Image 2 Exact Match) */}
@@ -1751,7 +1736,6 @@
                                 </button>
                             </div>
                         </div>
-                        <span className="hero-caption">{showcaseCfg.caption}</span>
                     </section>
 
                     {/* 7. Campaign Banner (Image 4 Match) */}
@@ -3585,7 +3569,6 @@
                                         <input type="text" placeholder="Eyebrow" value={cmsDraft.showcase?.eyebrow || ''} onChange={e => setCmsDraft({ ...cmsDraft, showcase: { ...cmsDraft.showcase, eyebrow: e.target.value } })} className="border p-1.5 rounded" />
                                         <input type="text" placeholder="Title (use \n for break)" value={(cmsDraft.showcase?.title || '').replace(/\n/g, '\\n')} onChange={e => setCmsDraft({ ...cmsDraft, showcase: { ...cmsDraft.showcase, title: e.target.value.replace(/\\n/g, '\n') } })} className="border p-1.5 rounded" />
                                         <input type="text" placeholder="Button Label" value={cmsDraft.showcase?.ctaText || ''} onChange={e => setCmsDraft({ ...cmsDraft, showcase: { ...cmsDraft.showcase, ctaText: e.target.value } })} className="border p-1.5 rounded" />
-                                        <input type="text" placeholder="Caption" value={cmsDraft.showcase?.caption || ''} onChange={e => setCmsDraft({ ...cmsDraft, showcase: { ...cmsDraft.showcase, caption: e.target.value } })} className="border p-1.5 rounded" />
                                     </div>
                                     <input type="text" placeholder="Description" value={cmsDraft.showcase?.copy || ''} onChange={e => setCmsDraft({ ...cmsDraft, showcase: { ...cmsDraft.showcase, copy: e.target.value } })} className="w-full border p-1.5 rounded" />
                                     <ImageField label="Showcase Background Picture" value={cmsDraft.showcase?.image} onChange={(val) => setCmsDraft({ ...cmsDraft, showcase: { ...cmsDraft.showcase, image: val } })} onToast={onToast} />
