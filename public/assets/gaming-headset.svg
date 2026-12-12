@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAFAFA" />
+      <stop offset="100%" stop-color="#F4F4F5" />
+    </linearGradient>
+    <linearGradient id="devGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181B" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.14" />
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgGrad)" rx="16" />
+  
+  <!-- Subtle Brand Watermark -->
+  <text x="360" y="48" font-family="'Manrope', sans-serif" font-weight="800" font-size="14" fill="#D4D4D8" text-anchor="end" letter-spacing="2">AU SHOWROOM</text>
+  
+  <g transform="translate(200, 195)" filter="url(#shadow)">
+
+    <!-- Headband -->
+    <path d="M-85,-20 C-85,-110 85,-110 85,-20" fill="none" stroke="url(#devGrad)" stroke-width="16" stroke-linecap="round" />
+    <path d="M-75,-20 C-75,-98 75,-98 75,-20" fill="none" stroke="#27272A" stroke-width="4" />
+    <!-- Earcups -->
+    <rect x="-105" y="-30" width="36" height="90" rx="18" fill="url(#devGrad)" />
+    <rect x="-97" y="-20" width="20" height="70" rx="10" fill="#18181B" />
+    <rect x="69" y="-30" width="36" height="90" rx="18" fill="url(#devGrad)" />
+    <rect x="77" y="-20" width="20" height="70" rx="10" fill="#18181B" />
+
+  </g>
+  
+  <!-- Product Label Strip -->
+  <rect x="20" y="335" width="360" height="48" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="36" y="358" font-family="'Manrope', sans-serif" font-weight="700" font-size="13" fill="#18181B">AU Pro Gaming Headset</text>
+  <text x="36" y="373" font-family="'Manrope', sans-serif" font-weight="600" font-size="10" fill="#D19A66">AU Gaming · 7.1 Surround · Mic</text>
+  <text x="364" y="364" font-family="'Manrope', sans-serif" font-weight="700" font-size="11" fill="#10B981" text-anchor="end">IN STOCK</text>
+</svg>

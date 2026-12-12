@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAFAFA" />
+      <stop offset="100%" stop-color="#F4F4F5" />
+    </linearGradient>
+    <linearGradient id="devGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.14" />
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgGrad)" rx="16" />
+  
+  <!-- Subtle Brand Watermark -->
+  <text x="360" y="48" font-family="'Manrope', sans-serif" font-weight="800" font-size="14" fill="#D4D4D8" text-anchor="end" letter-spacing="2">AU SHOWROOM</text>
+  
+  <g transform="translate(200, 195)" filter="url(#shadow)">
+
+    <!-- Power Bank / Accessory Body -->
+    <rect x="-70" y="-100" width="140" height="200" rx="20" fill="url(#devGrad)" stroke="#D4D4D8" stroke-width="3"/>
+    <!-- LED Indicators -->
+    <circle cx="-30" cy="-70" r="4" fill="#22C55E" />
+    <circle cx="-15" cy="-70" r="4" fill="#22C55E" />
+    <circle cx="0" cy="-70" r="4" fill="#22C55E" />
+    <circle cx="15" cy="-70" r="4" fill="#22C55E" />
+    <!-- USB Ports -->
+    <rect x="-35" y="-95" width="25" height="10" rx="3" fill="#18181B" />
+    <rect x="10" y="-95" width="25" height="10" rx="3" fill="#18181B" />
+    <!-- Fast Charge Icon -->
+    <path d="M5,-20 L-10,10 L0,10 L-5,35 L12,5 L0,5 Z" fill="#E5C07B" stroke="#D19A66" stroke-width="1.5"/>
+
+  </g>
+  
+  <!-- Product Label Strip -->
+  <rect x="20" y="335" width="360" height="48" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="36" y="358" font-family="'Manrope', sans-serif" font-weight="700" font-size="13" fill="#18181B">Aluminium Ergonomic Laptop Stand</text>
+  <text x="36" y="373" font-family="'Manrope', sans-serif" font-weight="600" font-size="10" fill="#D19A66">AU Select · Foldable · 10-17″</text>
+  <text x="364" y="364" font-family="'Manrope', sans-serif" font-weight="700" font-size="11" fill="#10B981" text-anchor="end">IN STOCK</text>
+</svg>

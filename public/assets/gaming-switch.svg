@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAFAFA" />
+      <stop offset="100%" stop-color="#F4F4F5" />
+    </linearGradient>
+    <linearGradient id="devGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.14" />
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgGrad)" rx="16" />
+  
+  <!-- Subtle Brand Watermark -->
+  <text x="360" y="48" font-family="'Manrope', sans-serif" font-weight="800" font-size="14" fill="#D4D4D8" text-anchor="end" letter-spacing="2">AU SHOWROOM</text>
+  
+  <g transform="translate(200, 195)" filter="url(#shadow)">
+
+    <!-- Gaming Console & Controller -->
+    <path d="M-80,-110 L-60,110 L-20,110 L-30,-110 Z" fill="url(#devGrad)" stroke="#E4E4E7" stroke-width="2"/>
+    <rect x="-20" y="-110" width="40" height="220" fill="#18181B" />
+    <path d="M20,-110 L30,110 L70,110 L90,-110 Z" fill="url(#devGrad)" stroke="#E4E4E7" stroke-width="2"/>
+    <!-- Blue Glow Accent -->
+    <line x1="-15" y1="-100" x2="-15" y2="100" stroke="#3B82F6" stroke-width="4"/>
+    <line x1="15" y1="-100" x2="15" y2="100" stroke="#3B82F6" stroke-width="4"/>
+
+  </g>
+  
+  <!-- Product Label Strip -->
+  <rect x="20" y="335" width="360" height="48" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="36" y="358" font-family="'Manrope', sans-serif" font-weight="700" font-size="13" fill="#18181B">Nintendo Switch OLED</text>
+  <text x="36" y="373" font-family="'Manrope', sans-serif" font-weight="600" font-size="10" fill="#D19A66">Nintendo · 7″ OLED · 64 GB</text>
+  <text x="364" y="364" font-family="'Manrope', sans-serif" font-weight="700" font-size="11" fill="#10B981" text-anchor="end">IN STOCK</text>
+</svg>
