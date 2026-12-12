@@ -9,7 +9,7 @@
 
 ## Live Demo (temporary)
 
-> **Notice:** This live version runs on the **Ashesi University school server** as part of a course project. It is **temporary** and may go offline at any time, **at most about 3 months** after launch (December 2026), when the course ends and the school server account is closed.
+> **Notice:** This live version runs on the **Ashesi University school server** as part of a course project. It is **temporary** and may go offline at any time, **at most about 3 months** after launch (December 2026), when the course ends. After that, the school server account may be closed or reassigned for other use.
 
 | | Link |
 |---|---|
