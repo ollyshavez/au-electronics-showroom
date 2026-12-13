@@ -1,0 +1,293 @@
+<mxfile host="app.diagrams.net" agent="Claude">
+  <diagram id="au-electronics-fig16" name="Figure 16 - Authentication Flow">
+    <mxGraphModel dx="1800" dy="1156" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2730" pageHeight="1740" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#18181B;" value="&amp;nbsp;Authentication and Administrator Authorisation Flow" vertex="1">
+          <mxGeometry height="40" width="2690" x="20" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="cwq8jyA7MzMBG0BtXj6k-1" edge="1" parent="1" source="z1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1365" y="79.00000000000023" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="z1" parent="1" style="swimlane;startSize=40;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#18181B;fillColor=#F5A623;strokeColor=light-dark(#F5A623,#000000);strokeWidth=2;swimlaneFillColor=#FFFFFF;collapsible=0;rounded=0;" value="COMMON AUTHENTICATION: ENTRY, REGISTRATION AND LOGIN (api/auth.php)" vertex="1">
+          <mxGeometry height="800" width="2170" x="20" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=1;arcSize=50;fontSize=11;fontStyle=1;fontColor=#FFFFFF;fillColor=#18181B;strokeColor=#18181B;strokeWidth=1.5;" value="Start – User Accesses AU Electronics" vertex="1">
+          <mxGeometry height="64" width="160" x="10" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="hasacc" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rhombus;fontSize=10.5;fillColor=#FFE6B3;strokeColor=#F5A623;strokeWidth=1.5;" value="Does the User Have an Account?" vertex="1">
+          <mxGeometry height="110" width="200" x="220" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="cap_reg" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;text;fontSize=12;fontStyle=1;fontColor=#8A5A00;align=left;verticalAlign=middle;" value="CUSTOMER REGISTRATION (NO ACCOUNT)" vertex="1">
+          <mxGeometry height="26" width="360" x="500" y="47" as="geometry" />
+        </mxCell>
+        <mxCell id="cap_log" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;text;fontSize=12;fontStyle=1;fontColor=#8A5A00;align=left;verticalAlign=middle;" value="LOGIN AND SESSION ESTABLISHMENT" vertex="1">
+          <mxGeometry height="26" width="400" x="480" y="577" as="geometry" />
+        </mxCell>
+        <mxCell id="R1" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;" value="Enter Registration Details" vertex="1">
+          <mxGeometry height="72" width="160" x="500" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="R2" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;" value="Validate Name, Email, Phone and Password" vertex="1">
+          <mxGeometry height="72" width="160" x="710" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="R3" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rhombus;fontSize=10.5;fillColor=#FFE6B3;strokeColor=#F5A623;strokeWidth=1.5;" value="Are Registration Details Valid?" vertex="1">
+          <mxGeometry height="110" width="180" x="910" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="R4" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;fontSize=10.5;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=1.5;" value="Check for Existing Email or Phone" vertex="1">
+          <mxGeometry height="80" width="140" x="1140" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="R5" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rhombus;fontSize=10.5;fillColor=#FFE6B3;strokeColor=#F5A623;strokeWidth=1.5;" value="Does the Account Already Exist?" vertex="1">
+          <mxGeometry height="110" width="180" x="1330" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="R6" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;" value="Hash Password Using bcrypt" vertex="1">
+          <mxGeometry height="72" width="160" x="1550" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="R7" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;fontSize=10.5;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=1.5;" value="Create Customer Account" vertex="1">
+          <mxGeometry height="80" width="140" x="1770" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="R8" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;" value="Create Authenticated Session" vertex="1">
+          <mxGeometry height="72" width="160" x="1970" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="E1" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=1.5;" value="Display Validation Error and Return to Registration Form" vertex="1">
+          <mxGeometry height="64" width="190" x="905" y="268" as="geometry" />
+        </mxCell>
+        <mxCell id="E2" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=1.5;" value="Display Duplicate Account Error" vertex="1">
+          <mxGeometry height="64" width="190" x="1325" y="268" as="geometry" />
+        </mxCell>
+        <mxCell id="L1" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;" value="Enter Email or Phone and Password" vertex="1">
+          <mxGeometry height="72" width="160" x="500" y="624" as="geometry" />
+        </mxCell>
+        <mxCell id="L2" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;" value="Submit Credentials to Authentication API (auth.php)" vertex="1">
+          <mxGeometry height="72" width="160" x="710" y="624" as="geometry" />
+        </mxCell>
+        <mxCell id="L3" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;fontSize=10.5;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=1.5;" value="Retrieve User Record" vertex="1">
+          <mxGeometry height="80" width="140" x="930" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="L4" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rhombus;fontSize=10.5;fillColor=#FFE6B3;strokeColor=#F5A623;strokeWidth=1.5;" value="Are Credentials Valid?" vertex="1">
+          <mxGeometry height="110" width="180" x="1120" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="L5" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rhombus;fontSize=10.5;fillColor=#FFE6B3;strokeColor=#F5A623;strokeWidth=1.5;" value="Is the Account Active?" vertex="1">
+          <mxGeometry height="110" width="180" x="1330" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="L6" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;" value="Regenerate Session ID and Establish Secure Session" vertex="1">
+          <mxGeometry height="80" width="160" x="1550" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="L7" parent="z1" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rhombus;fontSize=10.5;fillColor=#FFE6B3;strokeColor=#F5A623;strokeWidth=1.5;" value="Is the User an Administrator?" vertex="1">
+          <mxGeometry height="110" width="180" x="1750" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="zc" parent="1" style="swimlane;startSize=40;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#18181B;fillColor=#F5A623;strokeColor=light-dark(#F5A623,#FFFFFF);strokeWidth=2;swimlaneFillColor=#FFFFFF;collapsible=0;rounded=0;" value="CUSTOMER ACCESS" vertex="1">
+          <mxGeometry height="540" width="460" x="2230" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="C1" parent="zc" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;" value="Open Customer Storefront / Account" vertex="1">
+          <mxGeometry height="72" width="220" x="120" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="C2" parent="zc" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=6;" value="&lt;b&gt;Access Permitted Customer Functions&lt;/b&gt;&lt;br&gt;• View Profile&lt;br&gt;• View Order History&lt;br&gt;• Update Personal Details&lt;br&gt;• Manage Wishlist" vertex="1">
+          <mxGeometry height="150" width="260" x="100" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="C3" parent="zc" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=1;arcSize=50;fontSize=12;fontStyle=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;" value="End – Customer Authenticated" vertex="1">
+          <mxGeometry height="50" width="220" x="120" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="za" parent="1" style="swimlane;startSize=40;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#18181B;fillColor=#F5A623;strokeColor=light-dark(#F5A623,#000000);strokeWidth=2;swimlaneFillColor=#FFFFFF;collapsible=0;rounded=0;" value="ADMINISTRATOR AUTHORISATION" vertex="1">
+          <mxGeometry height="950" width="460" x="2230" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="A1" parent="za" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;" value="Check Administrator Role and Account Status" vertex="1">
+          <mxGeometry height="72" width="220" x="120" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="A2" parent="za" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;fontSize=10.5;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=1.5;" value="Re-read User Record from Database" vertex="1">
+          <mxGeometry height="80" width="160" x="150" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="A3" parent="za" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rhombus;fontSize=10.5;fillColor=#FFE6B3;strokeColor=#F5A623;strokeWidth=1.5;" value="Is Role = Admin and Status = Active?" vertex="1">
+          <mxGeometry height="120" width="220" x="120" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="A4" parent="za" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;" value="Open Administrator Back-Office Dashboard" vertex="1">
+          <mxGeometry height="72" width="220" x="120" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="A5" parent="za" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=6;" value="&lt;b&gt;Access Protected Administrative Functions&lt;/b&gt;&lt;br&gt;• Product and Inventory Management&lt;br&gt;• Order and Payment Management&lt;br&gt;• Customer Management&lt;br&gt;• Sales Reports&lt;br&gt;• Website Settings and Coupons" vertex="1">
+          <mxGeometry height="170" width="260" x="100" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="A6" parent="za" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=1;arcSize=50;fontSize=12;fontStyle=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;" value="End – Administrator Authenticated" vertex="1">
+          <mxGeometry height="50" width="220" x="120" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="z4" parent="1" style="swimlane;startSize=40;html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#18181B;fillColor=#F5A623;strokeColor=light-dark(#F5A623,#000000);strokeWidth=2;swimlaneFillColor=#FFFFFF;collapsible=0;rounded=0;align=left;spacingLeft=20;" value="FAILED AUTHENTICATION AND ACCESS-DENIED OUTCOMES" vertex="1">
+          <mxGeometry height="750" width="2170" x="20" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="F1" parent="z4" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;" value="Record Failed Login Attempt" vertex="1">
+          <mxGeometry height="64" width="170" x="1125" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="F2" parent="z4" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rhombus;fontSize=10.5;fillColor=#FFE6B3;strokeColor=#F5A623;strokeWidth=1.5;" value="Five Failed Attempts Reached?" vertex="1">
+          <mxGeometry height="110" width="210" x="1105" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="F3" parent="z4" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=1.5;" value="Display Login Error and Allow Another Attempt" vertex="1">
+          <mxGeometry height="64" width="190" x="765" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="F4" parent="z4" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=1;arcSize=30;fontSize=11;fontStyle=1;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;" value="Lock Sign-In for 15 Minutes and Return HTTP 429" vertex="1">
+          <mxGeometry height="70" width="220" x="1100" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="D403" parent="z4" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=1;arcSize=30;fontSize=11;fontStyle=1;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;" value="Deny Access (HTTP 403) – Account Deactivated" vertex="1">
+          <mxGeometry height="70" width="190" x="1325" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="AF403" parent="z4" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=1;arcSize=30;fontSize=11;fontStyle=1;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;" value="Deny Access (HTTP 403) – Not an Active Administrator" vertex="1">
+          <mxGeometry height="70" width="200" x="1740" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="N1" parent="z4" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=0;fontSize=11;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;" value="Non-Administrator Requests a Protected Administrator Operation" vertex="1">
+          <mxGeometry height="70" width="240" x="90" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="N2" parent="z4" style="fontFamily=Arial;fontColor=#18181B;html=1;whiteSpace=wrap;rounded=1;arcSize=30;fontSize=11;fontStyle=1;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;" value="Deny Access (HTTP 403) – Customers Cannot Access Administrator Functions" vertex="1">
+          <mxGeometry height="70" width="240" x="90" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="hasacc" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_no" edge="1" parent="1" source="hasacc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="R1" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_yes" edge="1" parent="1" source="hasacc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="L1" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_r12" edge="1" parent="1" source="R1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="R2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r23" edge="1" parent="1" source="R2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="R3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r34" edge="1" parent="1" source="R3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="R4" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r45" edge="1" parent="1" source="R4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="R5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r56" edge="1" parent="1" source="R5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="R6" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r67" edge="1" parent="1" source="R6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="R7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r78" edge="1" parent="1" source="R7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="R8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r3e1" edge="1" parent="1" source="R3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="E1" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_e1r1" edge="1" parent="1" source="E1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="R1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_r5e2" edge="1" parent="1" source="R5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="E2" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_e2l1" edge="1" parent="1" source="E2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="L1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1440" y="490" />
+              <mxPoint x="480" y="490" />
+              <mxPoint x="480" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_r8c1" edge="1" parent="1" source="R8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="C1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l12" edge="1" parent="1" source="L1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="L2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l23" edge="1" parent="1" source="L2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="L3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l34" edge="1" parent="1" source="L3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="L4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l45" edge="1" parent="1" source="L4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="L5" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l56" edge="1" parent="1" source="L5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="L6" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l67" edge="1" parent="1" source="L6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="L7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l4f1" edge="1" parent="1" source="L4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="F1" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l5d" edge="1" parent="1" source="L5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="D403" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_f12" edge="1" parent="1" source="F1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="F2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_f2f3" edge="1" parent="1" source="F2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="F3" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_f3l1" edge="1" parent="1" source="F3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="L1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="1190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_f2f4" edge="1" parent="1" source="F2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="F4" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l7c1" edge="1" parent="1" source="L7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="C1" value="No">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <Array as="points">
+              <mxPoint x="2210" y="760" />
+              <mxPoint x="2210" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_l7a1" edge="1" parent="1" source="L7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="A1" value="Yes">
+          <mxGeometry relative="1" x="-0.7" as="geometry">
+            <Array as="points">
+              <mxPoint x="1860" y="850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_c12" edge="1" parent="1" source="C1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="C2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c23" edge="1" parent="1" source="C2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="C3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_a12" edge="1" parent="1" source="A1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="A2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_a23" edge="1" parent="1" source="A2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="A3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_a34" edge="1" parent="1" source="A3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="A4" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_a45" edge="1" parent="1" source="A4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="A5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_a56" edge="1" parent="1" source="A5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="A6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_a3f" edge="1" parent="1" source="A3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="AF403" value="No">
+          <mxGeometry relative="1" x="-0.8" as="geometry">
+            <Array as="points">
+              <mxPoint x="1860" y="1120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_n12" edge="1" parent="1" source="N1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#B85450;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#18181B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="N2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

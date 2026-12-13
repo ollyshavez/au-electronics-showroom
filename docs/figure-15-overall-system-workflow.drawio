@@ -1,0 +1,447 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="AU Electronics System Designer" version="24.7.17">
+  <diagram id="au-fig15" name="Figure 15 - Overall AU Electronics System Workflow">
+    <mxGraphModel dx="1422" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1272" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title_banner" value="&lt;b&gt;Figure 15: Overall AU Electronics System Workflow&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:11px;color:#E4E4E7;font-weight:normal'&gt;End-to-End Customer Services, Server-Validated Ordering &amp;amp; Payment Branches (COD / NardoPay), and Staff Back Office&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#18181B;strokeColor=#F5A623;strokeWidth=2;fontColor=#FFFFFF;fontFamily=Arial;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="28" y="16" width="1744" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="sec_left" value="LEFT SECTION – CUSTOMER SERVICES" style="swimlane;whiteSpace=wrap;html=1;startSize=32;rounded=1;arcSize=4;fillColor=#18181B;swimlaneFillColor=#FAFAFA;strokeColor=#D4D4D8;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="28" y="94" width="302" height="1004" as="geometry" />
+        </mxCell>
+        <mxCell id="sec_center" value="CENTRE SECTION – CUSTOMER ORDERING AND PAYMENT PROCESS" style="swimlane;whiteSpace=wrap;html=1;startSize=32;rounded=1;arcSize=4;fillColor=#18181B;swimlaneFillColor=#FFFFFF;strokeColor=#18181B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#F5A623;" vertex="1" parent="1">
+          <mxGeometry x="352" y="94" width="1076" height="1004" as="geometry" />
+        </mxCell>
+        <mxCell id="sec_right" value="RIGHT SECTION – ADMINISTRATOR BACK OFFICE" style="swimlane;whiteSpace=wrap;html=1;startSize=32;rounded=1;arcSize=4;fillColor=#18181B;swimlaneFillColor=#FAFAFA;strokeColor=#D4D4D8;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="94" width="322" height="1004" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_branch_a" value="Branch A – Cash on Delivery" style="swimlane;whiteSpace=wrap;html=1;startSize=32;rounded=1;arcSize=4;fillColor=#334155;swimlaneFillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="sec_center">
+          <mxGeometry x="22" y="702" width="290" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_branch_b" value="Branch B – NardoPay (Mobile Money / Card)" style="swimlane;whiteSpace=wrap;html=1;startSize=32;rounded=1;arcSize=4;fillColor=#6B21A8;swimlaneFillColor=#FAF5FF;strokeColor=#C084FC;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="sec_center">
+          <mxGeometry x="334" y="702" width="720" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="cs_reg" value="&lt;b&gt;1. Customer Registration &amp;amp; Login&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Sign up (8+ char password, terms),&lt;br&gt;Sign in (5-try lockout), or browse as Guest&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_left">
+          <mxGeometry x="28" y="66" width="246" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="cs_profile" value="&lt;b&gt;2. Customer Profile &amp;amp; Order History&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Update name, phone, Kigali/Rwanda&lt;br&gt;district &amp;amp; address; view past orders&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_left">
+          <mxGeometry x="28" y="210" width="246" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="cs_wish" value="&lt;b&gt;3. Wishlist&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Save favourite devices &amp;amp; transfer&lt;br&gt;selected items into Shopping Cart&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_left">
+          <mxGeometry x="28" y="354" width="246" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="cs_track" value="&lt;b&gt;4. Order Tracking&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Lookup via order_ref + matching phone;&lt;br&gt;reconciles open NardoPay sessions&lt;br&gt;with NardoPay API on view&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_left">
+          <mxGeometry x="28" y="492" width="246" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="cs_note" value="&lt;b&gt;Account &amp;amp; Guest Access Rule&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;• Customers can order as Guests&lt;br&gt;  or Signed-In Users.&lt;br&gt;• Signed-in users get pre-filled&lt;br&gt;  checkout &amp;amp; user_id-linked orders.&lt;/span&gt;" style="rounded=1;arcSize=8;align=left;spacingLeft=10;spacingRight=8;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#F5A623;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sec_left">
+          <mxGeometry x="28" y="644" width="246" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="c_start" value="&lt;b&gt;1. Start: Customer Visits&lt;br&gt;AU Electronics&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#18181B;strokeColor=#F5A623;strokeWidth=1.5;fontColor=#FFFFFF;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="32" y="54" width="210" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="c_browse" value="&lt;b&gt;2. Browse Products,&lt;br&gt;Categories &amp;amp; Search&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Brand, category &amp;amp; max-price filters&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="278" y="54" width="224" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="c_detail" value="&lt;b&gt;3. View Product Details&lt;br&gt;&amp;amp; Select Options&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Specs, colour/storage variants &amp;amp; stock&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="538" y="54" width="224" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="c_cart" value="&lt;b&gt;4. Add Products to&lt;br&gt;Shopping Cart&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Qty controls &amp;amp; optional coupon code&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="798" y="54" width="244" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="c_checkout" value="&lt;b&gt;5. Proceed to Checkout&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Guest or Signed-In Customer&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="408" y="144" width="280" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="c_details" value="&lt;b&gt;6. Enter Customer &amp;amp; Delivery Details&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Name, RW phone, email, district/pickup, payment choice&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="398" y="210" width="300" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dec_valid" value="&lt;b&gt;7. Is Order&lt;br&gt;Information Valid?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="453" y="282" width="190" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c_err_valid" value="&lt;b&gt;Display Validation Error &amp;amp;&lt;br&gt;Return to Checkout Details&lt;/b&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="70" y="290" width="232" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="c_srv_val" value="&lt;b&gt;8. Validate Products, Prices &amp;amp; Stock&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Server (api/orders.php) recomputes prices &amp;amp; rules&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="393" y="372" width="310" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dec_stock" value="&lt;b&gt;9. Are Products&lt;br&gt;Available?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="453" y="442" width="190" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c_err_stock" value="&lt;b&gt;Display Stock / Validation Error&lt;br&gt;&amp;amp; Return to Checkout&lt;/b&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="70" y="450" width="232" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="c_calc" value="&lt;b&gt;10. Calculate Order Total &amp;amp; Delivery Fee&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Kigali 2k / Upcountry 5k / Pickup 0 RWF; coupon applied&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="393" y="528" width="310" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="c_create" value="&lt;b&gt;11. Create Order &amp;amp; Deduct Stock&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;DB transaction reserves stock in au_products &amp;amp; au_orders&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="393" y="588" width="310" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dec_pay" value="&lt;b&gt;12. Select Payment&lt;br&gt;Method?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="443" y="646" width="210" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="ba_rec" value="&lt;b&gt;Record Order with Payment Pending&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;No online gateway session created&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sub_branch_a">
+          <mxGeometry x="30" y="40" width="230" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ba_stat" value="&lt;b&gt;Set order_status = Processing&lt;br&gt;payment_status = Pending&lt;br&gt;(Pay on Delivery)&lt;/b&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sub_branch_a">
+          <mxGeometry x="30" y="114" width="230" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="bb_sess" value="&lt;b&gt;Create NardoPay&lt;br&gt;Checkout Session&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Order starts Awaiting Payment&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sub_branch_b">
+          <mxGeometry x="18" y="38" width="198" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="bb_host" value="&lt;b&gt;External: NardoPay&lt;br&gt;Hosted Checkout&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Redirect &amp;amp; customer completes pay&lt;/span&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#F3E8FF;strokeColor=#9333EA;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sub_branch_b">
+          <mxGeometry x="242" y="38" width="218" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="bb_ver" value="&lt;b&gt;Verify Payment&lt;br&gt;Server-Side (NardoPay)&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Return/Track/Admin (no HTTP webhook)&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sub_branch_b">
+          <mxGeometry x="486" y="38" width="216" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="bb_dec" value="&lt;b&gt;Was Payment&lt;br&gt;Verified?&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sub_branch_b">
+          <mxGeometry x="308" y="96" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="bb_paid" value="&lt;b&gt;Set payment_status = Paid&lt;br&gt;&amp;amp; order_status = Processing&lt;/b&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sub_branch_b">
+          <mxGeometry x="18" y="152" width="214" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="bb_pend" value="&lt;b&gt;Keep Order&lt;br&gt;Awaiting Payment&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Unpaid until NardoPay confirms&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sub_branch_b">
+          <mxGeometry x="292" y="152" width="212" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="bb_fail" value="&lt;b&gt;Cancel Order &amp;amp; Restore&lt;br&gt;Reserved Stock&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Failed / Cancelled / Expired&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sub_branch_b">
+          <mxGeometry x="520" y="152" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ready" value="&lt;b&gt;Order Available for Administrative Management&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;End of Customer Checkout Flow · Ready for Dispatch / Payment Confirmation&lt;/span&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#F5A623;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_center">
+          <mxGeometry x="202" y="932" width="340" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_login" value="&lt;b&gt;1. Administrator Login&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#D4D4D8'&gt;backoffice.php / #admin&lt;br&gt;Active admin account &amp;amp; CSRF check&lt;/span&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#18181B;strokeColor=#F5A623;strokeWidth=1.5;fontColor=#FFFFFF;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_right">
+          <mxGeometry x="32" y="54" width="258" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_dash" value="&lt;b&gt;2. Access Back-Office Dashboard&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Role-verified administrative workspace&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=11;verticalAlign=middle;" vertex="1" parent="sec_right">
+          <mxGeometry x="32" y="146" width="258" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_prod" value="&lt;b&gt;3. Manage Products &amp;amp; Inventory&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Add/edit products, prices, variants,&lt;br&gt;stock &amp;amp; upload images&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sec_right">
+          <mxGeometry x="52" y="244" width="246" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_ord" value="&lt;b&gt;4. Manage Orders &amp;amp; Payments&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Update order_status &amp;amp; payment_status.&lt;br&gt;Note: Manual admin cancellation&lt;br&gt;does NOT auto-restore stock.&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sec_right">
+          <mxGeometry x="52" y="350" width="246" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_cust" value="&lt;b&gt;5. Manage Customer Accounts&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;View users, switch role,&lt;br&gt;activate / deactivate or delete&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sec_right">
+          <mxGeometry x="52" y="478" width="246" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_rep" value="&lt;b&gt;6. View Sales Reports&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Revenue totals, order metrics,&lt;br&gt;SKU stock &amp;amp; low-stock alerts&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sec_right">
+          <mxGeometry x="52" y="584" width="246" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_set" value="&lt;b&gt;7. Manage Website Settings&lt;br&gt;&amp;amp; Coupons&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Hero/banners, contact links,&lt;br&gt;coupon codes &amp;amp; free delivery rules&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sec_right">
+          <mxGeometry x="52" y="690" width="246" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_end" value="&lt;b&gt;Fulfilment &amp;amp; Store Control Complete&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#D4D4D8'&gt;Changes saved to MySQL &amp;amp; Storefront&lt;/span&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#18181B;strokeColor=#F5A623;strokeWidth=1.5;fontColor=#FFFFFF;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="sec_right">
+          <mxGeometry x="52" y="814" width="246" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_box" value="&lt;b&gt;Notation &amp;amp; Colour Legend&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;• Rounded Box: Start / End / External Service (Purple = NardoPay)&lt;br&gt;• Blue Rectangle: System Process   • Amber Diamond: Decision Branch&lt;br&gt;• Green Box: Successful Completion   • Red Box: Error / Cancelled + Stock Restore&lt;br&gt;• Cylinder: MySQL / MariaDB Persistence Layer (Solid = Flow, Dashed = DB Read/Write)&lt;/span&gt;" style="rounded=1;arcSize=8;align=left;spacingLeft=10;spacingRight=8;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#D4D4D8;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="28" y="1134" width="510" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="db_mysql" value="&lt;b&gt;AU Electronics Database (MySQL / MariaDB)&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;Products, Orders, Customers, Users, Payments and Settings&lt;br&gt;(Tables: au_products, au_orders, au_order_items, au_users, au_site_settings, au_login_attempts)&lt;/span&gt;" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=16;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=12;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="596" y="1124" width="560" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="tech_note" value="&lt;b&gt;Verified System Rules &amp;amp; HTTP Deployment Constraints&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:9.5px;font-weight:normal;color:#52525B'&gt;• Prices, fees &amp;amp; stock validated server-side; stock deducted at order creation.&lt;br&gt;• NardoPay verified server-side via session lookup on return, tracking &amp;amp; admin view.&lt;br&gt;• HTTP deployment (school server): NardoPay HTTPS webhooks are inactive.&lt;br&gt;• Payment channels: Cash on Delivery &amp;amp; NardoPay (MoMo / Card) — no Airtel Money.&lt;/span&gt;" style="rounded=1;arcSize=8;align=left;spacingLeft=10;spacingRight=8;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#F5A623;strokeWidth=1.5;fontColor=#18181B;fontFamily=Arial;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1212" y="1134" width="560" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cs1" value="Signed-In / Guest" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563EB;strokeWidth=1.6;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#2563EB;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="cs_reg" target="c_start">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="302" y="198" />
+              <mxPoint x="341" y="198" />
+              <mxPoint x="341" y="177" />
+              <mxPoint x="384" y="177" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cs2" value="Auth Session" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.6;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#64748B;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="cs_profile" target="cs_reg">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="179" y="304" />
+              <mxPoint x="179" y="246" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cs3" value="Add Saved Item" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563EB;strokeWidth=1.6;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#2563EB;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="cs_wish" target="c_cart">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="302" y="488" />
+              <mxPoint x="341" y="488" />
+              <mxPoint x="341" y="136" />
+              <mxPoint x="1272" y="136" />
+              <mxPoint x="1272" y="148" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cs_db1" value="Read/Write User &amp;amp; Orders" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0284C7;strokeWidth=1.6;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#0284C7;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="cs_profile" target="db_mysql">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="56" y="347" />
+              <mxPoint x="40" y="347" />
+              <mxPoint x="40" y="1112" />
+              <mxPoint x="690" y="1112" />
+              <mxPoint x="690" y="1124" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cs_db2" value="Read Order &amp;amp; Reconcile" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0284C7;strokeWidth=1.6;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#0284C7;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="cs_track" target="db_mysql">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="179" y="678" />
+              <mxPoint x="179" y="1086" />
+              <mxPoint x="740" y="1086" />
+              <mxPoint x="740" y="1124" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_c1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_start" target="c_browse">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_browse" target="c_detail">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_detail" target="c_cart">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_cart" target="c_checkout">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1272" y="206" />
+              <mxPoint x="1272" y="260" />
+              <mxPoint x="1040" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_c5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_checkout" target="c_details">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_details" target="c_dec_valid">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c7_no" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#DC2626;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_dec_valid" target="c_err_valid">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c7_ret" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=1.6;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#DC2626;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_err_valid" target="c_details">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="538" y="384" />
+              <mxPoint x="538" y="329" />
+              <mxPoint x="750" y="329" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_c7_yes" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#16A34A;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#16A34A;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_dec_valid" target="c_srv_val">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_srv_val" target="c_dec_stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c9_no" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#DC2626;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_dec_stock" target="c_err_stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c9_ret" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=1.6;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#DC2626;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_err_stock" target="c_details">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="422" y="570" />
+              <mxPoint x="394" y="570" />
+              <mxPoint x="394" y="316" />
+              <mxPoint x="750" y="316" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_c9_yes" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#16A34A;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#16A34A;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_dec_stock" target="c_calc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_calc" target="c_create">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_create" target="c_dec_pay">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pay_a" value="Cash on Delivery" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#334155;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_dec_pay" target="ba_rec">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="795" y="772" />
+              <mxPoint x="519" y="772" />
+              <mxPoint x="519" y="836" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pay_b" value="NardoPay" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6B21A8;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#6B21A8;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_dec_pay" target="bb_sess">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1005" y="772" />
+              <mxPoint x="1035" y="772" />
+              <mxPoint x="1035" y="782" />
+              <mxPoint x="760" y="782" />
+              <mxPoint x="760" y="834" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ba1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="ba_rec" target="ba_stat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ba2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#16A34A;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#16A34A;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="ba_stat" target="c_ready">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="519" y="978" />
+              <mxPoint x="519" y="1053" />
+              <mxPoint x="554" y="1053" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_bb1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6B21A8;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#6B21A8;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="bb_sess" target="bb_host">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bb2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6B21A8;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#6B21A8;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="bb_host" target="bb_ver">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bb3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="bb_ver" target="bb_dec">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1280" y="878" />
+              <mxPoint x="1280" y="917" />
+              <mxPoint x="1174" y="917" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_bb_yes" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#16A34A;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#16A34A;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="bb_dec" target="bb_paid">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="994" y="917" />
+              <mxPoint x="811" y="917" />
+              <mxPoint x="811" y="948" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_bb_pend" value="No / Pending" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#D97706;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="bb_dec" target="bb_pend">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bb_fail" value="Failed / Cancelled / Expired" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#DC2626;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="bb_dec" target="bb_fail">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1174" y="926" />
+              <mxPoint x="1299" y="926" />
+              <mxPoint x="1299" y="948" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_bb_ready" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#16A34A;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#16A34A;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="bb_paid" target="c_ready">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="811" y="994" />
+              <mxPoint x="811" y="1026" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ready_admin" value="Order Ready for Admin Management" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F5A623;strokeWidth=2.2;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#F5A623;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_ready" target="ad_ord">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="894" y="1053" />
+              <mxPoint x="1438" y="1053" />
+              <mxPoint x="1438" y="493" />
+              <mxPoint x="1502" y="493" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_db_val" value="Read Prices &amp;amp; Stock" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0284C7;strokeWidth=1.6;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#0284C7;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_srv_val" target="db_mysql">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1055" y="491" />
+              <mxPoint x="1418" y="491" />
+              <mxPoint x="1418" y="1084" />
+              <mxPoint x="960" y="1084" />
+              <mxPoint x="960" y="1124" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_db_crt" value="Write Order &amp;amp; Deduct Stock" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0284C7;strokeWidth=1.6;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#0284C7;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="c_create" target="db_mysql">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1055" y="704" />
+              <mxPoint x="1410" y="704" />
+              <mxPoint x="1410" y="1094" />
+              <mxPoint x="900" y="1094" />
+              <mxPoint x="900" y="1124" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_db_fail" value="Restore Stock" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=1.6;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#DC2626;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="bb_fail" target="db_mysql">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1299" y="994" />
+              <mxPoint x="1299" y="1104" />
+              <mxPoint x="1020" y="1104" />
+              <mxPoint x="1020" y="1124" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ad1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="ad_login" target="ad_dash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ad_m0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="ad_dash" target="ad_prod">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1482" y="269" />
+              <mxPoint x="1468" y="269" />
+              <mxPoint x="1468" y="376" />
+              <mxPoint x="1502" y="376" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ad_m1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="ad_dash" target="ad_ord">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1482" y="269" />
+              <mxPoint x="1468" y="269" />
+              <mxPoint x="1468" y="493" />
+              <mxPoint x="1502" y="493" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ad_m2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="ad_dash" target="ad_cust">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1482" y="269" />
+              <mxPoint x="1468" y="269" />
+              <mxPoint x="1468" y="610" />
+              <mxPoint x="1502" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ad_m3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="ad_dash" target="ad_rep">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1482" y="269" />
+              <mxPoint x="1468" y="269" />
+              <mxPoint x="1468" y="716" />
+              <mxPoint x="1502" y="716" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ad_m4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="ad_dash" target="ad_set">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1482" y="269" />
+              <mxPoint x="1468" y="269" />
+              <mxPoint x="1468" y="825" />
+              <mxPoint x="1502" y="825" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ad_end" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3F3F46;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3F3F46;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="ad_set" target="ad_end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ad_db" value="CRUD Products, Orders, Users, Settings" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0284C7;strokeWidth=1.6;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#0284C7;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" edge="1" parent="1" source="ad_end" target="db_mysql">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1625" y="968" />
+              <mxPoint x="1625" y="1114" />
+              <mxPoint x="1080" y="1114" />
+              <mxPoint x="1080" y="1124" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

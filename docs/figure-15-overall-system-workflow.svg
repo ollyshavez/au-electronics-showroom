@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1272" viewBox="0 0 1800 1272" style="background:#FFFFFF;font-family:Arial,Helvetica,sans-serif;">
+<defs>
+<marker id="arr_2563EB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563EB"/></marker>
+<marker id="arr_0284C7" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#0284C7"/></marker>
+<marker id="arr_D97706" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#D97706"/></marker>
+<marker id="arr_3F3F46" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#3F3F46"/></marker>
+<marker id="arr_16A34A" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#16A34A"/></marker>
+<marker id="arr_334155" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/></marker>
+<marker id="arr_F5A623" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#F5A623"/></marker>
+<marker id="arr_DC2626" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#DC2626"/></marker>
+<marker id="arr_64748B" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#64748B"/></marker>
+<marker id="arr_6B21A8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#6B21A8"/></marker>
+</defs>
+<rect x="28" y="16" width="1744" height="62" rx="8" fill="#18181B" stroke="#F5A623" stroke-width="2.5"/>
+<text x="900.0" y="42" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="bold">Figure 15: Overall AU Electronics System Workflow</text>
+<text x="900.0" y="63" text-anchor="middle" fill="#E4E4E7" font-size="11.5">End-to-End Customer Services, Server-Validated Ordering &amp; Payment Branches (COD / NardoPay), and Staff Back Office</text>
+<rect x="28" y="94" width="302" height="1004" rx="8" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.5"/>
+<path d="M 36 94 L 322 94 Q 330 94 330 102 L 330 126 L 28 126 L 28 102 Q 28 94 36 94 Z" fill="#18181B"/>
+<text x="179.0" y="114" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">LEFT SECTION – CUSTOMER SERVICES</text>
+<rect x="352" y="94" width="1076" height="1004" rx="8" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5"/>
+<path d="M 360 94 L 1420 94 Q 1428 94 1428 102 L 1428 126 L 352 126 L 352 102 Q 352 94 360 94 Z" fill="#18181B"/>
+<text x="890.0" y="114" text-anchor="middle" fill="#F5A623" font-size="12" font-weight="bold">CENTRE SECTION – CUSTOMER ORDERING AND PAYMENT PROCESS</text>
+<rect x="1450" y="94" width="322" height="1004" rx="8" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.5"/>
+<path d="M 1458 94 L 1764 94 Q 1772 94 1772 102 L 1772 126 L 1450 126 L 1450 102 Q 1450 94 1458 94 Z" fill="#18181B"/>
+<text x="1611.0" y="114" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">RIGHT SECTION – ADMINISTRATOR BACK OFFICE</text>
+<rect x="374" y="796" width="290" height="208" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+<path d="M 382 796 L 656 796 Q 664 796 664 804 L 664 828 L 374 828 L 374 804 Q 374 796 382 796 Z" fill="#334155"/>
+<text x="519.0" y="816" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">Branch A – Cash on Delivery</text>
+<rect x="686" y="796" width="720" height="208" rx="8" fill="#FAF5FF" stroke="#C084FC" stroke-width="1.5"/>
+<path d="M 694 796 L 1398 796 Q 1406 796 1406 804 L 1406 828 L 686 828 L 686 804 Q 686 796 694 796 Z" fill="#6B21A8"/>
+<text x="1046.0" y="816" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">Branch B – NardoPay (Mobile Money / Card)</text>
+<path d="M 302.0 203.0 L 302.0 198.0 L 341.0 198.0 L 341.0 177.0 L 384.0 177.0 L 384.0 177.0" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr_2563EB)"/>
+<path d="M 179.0 304.0 L 179.0 304.0 L 179.0 246.0 L 179.0 246.0" fill="none" stroke="#64748B" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr_64748B)"/>
+<path d="M 302.0 488.0 L 302.0 488.0 L 341.0 488.0 L 341.0 136.0 L 1272.0 136.0 L 1272.0 148.0 L 1272.0 148.0" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr_2563EB)"/>
+<path d="M 56.0 347.0 L 56.0 347.0 L 40.0 347.0 L 40.0 1112.0 L 690.0 1112.0 L 690.0 1124.0 L 876.0 1124.0" fill="none" stroke="#0284C7" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr_0284C7)"/>
+<path d="M 179.0 678.0 L 179.0 678.0 L 179.0 1086.0 L 740.0 1086.0 L 740.0 1124.0 L 876.0 1124.0" fill="none" stroke="#0284C7" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr_0284C7)"/>
+<path d="M 594.0 177.0 L 630.0 177.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 854.0 177.0 L 890.0 177.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 1114.0 177.0 L 1150.0 177.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 1272.0 206.0 L 1272.0 206.0 L 1272.0 260.0 L 1040.0 260.0 L 1040.0 260.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 900.0 282.0 L 900.0 304.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 900.0 354.0 L 900.0 376.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 805.0 410.0 L 654.0 410.0" fill="none" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arr_DC2626)"/>
+<path d="M 538.0 384.0 L 538.0 384.0 L 538.0 329.0 L 750.0 329.0 L 750.0 329.0" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr_DC2626)"/>
+<path d="M 900.0 444.0 L 900.0 466.0" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arr_16A34A)"/>
+<path d="M 900.0 516.0 L 900.0 536.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 805.0 570.0 L 654.0 570.0" fill="none" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arr_DC2626)"/>
+<path d="M 422.0 570.0 L 422.0 570.0 L 394.0 570.0 L 394.0 316.0 L 750.0 316.0 L 750.0 329.0" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr_DC2626)"/>
+<path d="M 900.0 604.0 L 900.0 622.0" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arr_16A34A)"/>
+<path d="M 900.0 666.0 L 900.0 682.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 900.0 726.0 L 900.0 740.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 795.0 772.0 L 795.0 772.0 L 519.0 772.0 L 519.0 836.0 L 519.0 836.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arr_334155)"/>
+<path d="M 1005.0 772.0 L 1005.0 772.0 L 1035.0 772.0 L 1035.0 782.0 L 760.0 782.0 L 760.0 834.0 L 803.0 834.0" fill="none" stroke="#6B21A8" stroke-width="1.6" marker-end="url(#arr_6B21A8)"/>
+<path d="M 519.0 880.0 L 519.0 910.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 519.0 978.0 L 519.0 978.0 L 519.0 1053.0 L 554.0 1053.0 L 554.0 1053.0" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arr_16A34A)"/>
+<path d="M 902.0 856.0 L 928.0 856.0" fill="none" stroke="#6B21A8" stroke-width="1.6" marker-end="url(#arr_6B21A8)"/>
+<path d="M 1146.0 856.0 L 1172.0 856.0" fill="none" stroke="#6B21A8" stroke-width="1.6" marker-end="url(#arr_6B21A8)"/>
+<path d="M 1280.0 878.0 L 1280.0 878.0 L 1280.0 917.0 L 1174.0 917.0 L 1174.0 917.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 994.0 917.0 L 994.0 917.0 L 811.0 917.0 L 811.0 948.0 L 811.0 948.0" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arr_16A34A)"/>
+<path d="M 1084.0 942.0 L 1084.0 948.0" fill="none" stroke="#D97706" stroke-width="1.6" marker-end="url(#arr_D97706)"/>
+<path d="M 1174.0 917.0 L 1174.0 926.0 L 1299.0 926.0 L 1299.0 948.0 L 1299.0 948.0" fill="none" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arr_DC2626)"/>
+<path d="M 811.0 994.0 L 811.0 994.0 L 811.0 1026.0 L 724.0 1026.0" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arr_16A34A)"/>
+<path d="M 894.0 1053.0 L 894.0 1053.0 L 1438.0 1053.0 L 1438.0 493.0 L 1502.0 493.0 L 1502.0 493.0" fill="none" stroke="#F5A623" stroke-width="2.2" marker-end="url(#arr_F5A623)"/>
+<path d="M 1055.0 491.0 L 1055.0 491.0 L 1418.0 491.0 L 1418.0 1084.0 L 960.0 1084.0 L 960.0 1124.0 L 876.0 1124.0" fill="none" stroke="#0284C7" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr_0284C7)"/>
+<path d="M 1055.0 704.0 L 1055.0 704.0 L 1410.0 704.0 L 1410.0 1094.0 L 900.0 1094.0 L 900.0 1124.0 L 876.0 1124.0" fill="none" stroke="#0284C7" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr_0284C7)"/>
+<path d="M 1299.0 994.0 L 1299.0 994.0 L 1299.0 1104.0 L 1020.0 1104.0 L 1020.0 1124.0 L 876.0 1124.0" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr_DC2626)"/>
+<path d="M 1611.0 208.0 L 1611.0 240.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 1482.0 269.0 L 1482.0 269.0 L 1468.0 269.0 L 1468.0 376.0 L 1502.0 376.0 L 1502.0 376.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 1482.0 269.0 L 1482.0 269.0 L 1468.0 269.0 L 1468.0 493.0 L 1502.0 493.0 L 1502.0 493.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 1482.0 269.0 L 1482.0 269.0 L 1468.0 269.0 L 1468.0 610.0 L 1502.0 610.0 L 1502.0 610.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 1482.0 269.0 L 1482.0 269.0 L 1468.0 269.0 L 1468.0 716.0 L 1502.0 716.0 L 1502.0 716.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 1482.0 269.0 L 1482.0 269.0 L 1468.0 269.0 L 1468.0 825.0 L 1502.0 825.0 L 1502.0 825.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 1625.0 866.0 L 1625.0 908.0" fill="none" stroke="#3F3F46" stroke-width="1.6" marker-end="url(#arr_3F3F46)"/>
+<path d="M 1625.0 968.0 L 1625.0 968.0 L 1625.0 1114.0 L 1080.0 1114.0 L 1080.0 1124.0 L 876.0 1124.0" fill="none" stroke="#0284C7" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr_0284C7)"/>
+<rect x="56" y="160" width="246" height="86" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="179.0" y="193.5" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">1. Customer Registration &amp; Login</text>
+<text x="179.0" y="209.5" text-anchor="middle" fill="#52525B" font-size="9.5">Sign up (8+ char password, terms),</text>
+<text x="179.0" y="222.0" text-anchor="middle" fill="#52525B" font-size="9.5">Sign in (5-try lockout), or browse as Guest</text>
+<rect x="56" y="304" width="246" height="86" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="179.0" y="337.5" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">2. Customer Profile &amp; Order History</text>
+<text x="179.0" y="353.5" text-anchor="middle" fill="#52525B" font-size="9.5">Update name, phone, Kigali/Rwanda</text>
+<text x="179.0" y="366.0" text-anchor="middle" fill="#52525B" font-size="9.5">district &amp; address; view past orders</text>
+<rect x="56" y="448" width="246" height="80" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="179.0" y="478.5" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">3. Wishlist</text>
+<text x="179.0" y="494.5" text-anchor="middle" fill="#52525B" font-size="9.5">Save favourite devices &amp; transfer</text>
+<text x="179.0" y="507.0" text-anchor="middle" fill="#52525B" font-size="9.5">selected items into Shopping Cart</text>
+<rect x="56" y="586" width="246" height="92" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="179.0" y="616.2" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">4. Order Tracking</text>
+<text x="179.0" y="632.2" text-anchor="middle" fill="#52525B" font-size="9.5">Lookup via order_ref + matching phone;</text>
+<text x="179.0" y="644.8" text-anchor="middle" fill="#52525B" font-size="9.5">reconciles open NardoPay sessions</text>
+<text x="179.0" y="657.2" text-anchor="middle" fill="#52525B" font-size="9.5">with NardoPay API on view</text>
+<rect x="56" y="738" width="246" height="108" rx="6" fill="#FFFBEB" stroke="#F5A623" stroke-width="1.5"/>
+<text x="68" y="758" fill="#18181B" font-size="11" font-weight="bold">Account &amp; Guest Access Rule</text>
+<text x="68" y="775" fill="#3F3F46" font-size="10">• Customers can order as Guests</text>
+<text x="68" y="790" fill="#3F3F46" font-size="10">  or Signed-In Users.</text>
+<text x="68" y="805" fill="#3F3F46" font-size="10">• Signed-in users get pre-filled</text>
+<text x="68" y="820" fill="#3F3F46" font-size="10">  checkout &amp; user_id-linked orders.</text>
+<rect x="384" y="148" width="210" height="58" rx="29.0" fill="#18181B" stroke="#F5A623" stroke-width="1.6"/>
+<text x="489.0" y="174.0" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">1. Start: Customer Visits</text>
+<text x="489.0" y="188.0" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">AU Electronics</text>
+<rect x="630" y="148" width="224" height="58" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="742.0" y="166.8" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">2. Browse Products,</text>
+<text x="742.0" y="180.8" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">Categories &amp; Search</text>
+<text x="742.0" y="196.8" text-anchor="middle" fill="#52525B" font-size="9.5">Brand, category &amp; max-price filters</text>
+<rect x="890" y="148" width="224" height="58" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="1002.0" y="166.8" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">3. View Product Details</text>
+<text x="1002.0" y="180.8" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">&amp; Select Options</text>
+<text x="1002.0" y="196.8" text-anchor="middle" fill="#52525B" font-size="9.5">Specs, colour/storage variants &amp; stock</text>
+<rect x="1150" y="148" width="244" height="58" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="1272.0" y="166.8" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">4. Add Products to</text>
+<text x="1272.0" y="180.8" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">Shopping Cart</text>
+<text x="1272.0" y="196.8" text-anchor="middle" fill="#52525B" font-size="9.5">Qty controls &amp; optional coupon code</text>
+<rect x="760" y="238" width="280" height="44" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="900.0" y="256.8" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">5. Proceed to Checkout</text>
+<text x="900.0" y="272.8" text-anchor="middle" fill="#52525B" font-size="9.5">Guest or Signed-In Customer</text>
+<rect x="750" y="304" width="300" height="50" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="900.0" y="325.8" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">6. Enter Customer &amp; Delivery Details</text>
+<text x="900.0" y="341.8" text-anchor="middle" fill="#52525B" font-size="9.5">Name, RW phone, email, district/pickup, payment choice</text>
+<polygon points="900.0,376 995,410.0 900.0,444 805,410.0" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+<text x="900.0" y="407.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">7. Is Order</text>
+<text x="900.0" y="420.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Information Valid?</text>
+<rect x="422" y="384" width="232" height="52" rx="5" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+<text x="538.0" y="407.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Display Validation Error &amp;</text>
+<text x="538.0" y="420.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Return to Checkout Details</text>
+<rect x="745" y="466" width="310" height="50" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="900.0" y="487.8" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">8. Validate Products, Prices &amp; Stock</text>
+<text x="900.0" y="503.8" text-anchor="middle" fill="#52525B" font-size="9.5">Server (api/orders.php) recomputes prices &amp; rules</text>
+<polygon points="900.0,536 995,570.0 900.0,604 805,570.0" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+<text x="900.0" y="567.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">9. Are Products</text>
+<text x="900.0" y="580.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Available?</text>
+<rect x="422" y="544" width="232" height="52" rx="5" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+<text x="538.0" y="567.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Display Stock / Validation Error</text>
+<text x="538.0" y="580.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">&amp; Return to Checkout</text>
+<rect x="745" y="622" width="310" height="44" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="900.0" y="640.8" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">10. Calculate Order Total &amp; Delivery Fee</text>
+<text x="900.0" y="656.8" text-anchor="middle" fill="#52525B" font-size="9.5">Kigali 2k / Upcountry 5k / Pickup 0 RWF; coupon applied</text>
+<rect x="745" y="682" width="310" height="44" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="900.0" y="700.8" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">11. Create Order &amp; Deduct Stock</text>
+<text x="900.0" y="716.8" text-anchor="middle" fill="#52525B" font-size="9.5">DB transaction reserves stock in au_products &amp; au_orders</text>
+<polygon points="900.0,740 1005,772.0 900.0,804 795,772.0" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+<text x="900.0" y="769.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">12. Select Payment</text>
+<text x="900.0" y="782.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Method?</text>
+<rect x="404" y="836" width="230" height="44" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="519.0" y="854.2" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Record Order with Payment Pending</text>
+<text x="519.0" y="869.2" text-anchor="middle" fill="#52525B" font-size="9.5">No online gateway session created</text>
+<rect x="404" y="910" width="230" height="68" rx="5" fill="#ECFDF5" stroke="#16A34A" stroke-width="1.5"/>
+<text x="519.0" y="934.5" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Set order_status = Processing</text>
+<text x="519.0" y="947.5" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">payment_status = Pending</text>
+<text x="519.0" y="960.5" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">(Pay on Delivery)</text>
+<rect x="704" y="834" width="198" height="44" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="803.0" y="845.8" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Create NardoPay</text>
+<text x="803.0" y="858.8" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Checkout Session</text>
+<text x="803.0" y="873.8" text-anchor="middle" fill="#52525B" font-size="9.5">Order starts Awaiting Payment</text>
+<rect x="928" y="834" width="218" height="44" rx="22.0" fill="#F3E8FF" stroke="#9333EA" stroke-width="1.6"/>
+<text x="1037.0" y="845.8" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">External: NardoPay</text>
+<text x="1037.0" y="858.8" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Hosted Checkout</text>
+<text x="1037.0" y="873.8" text-anchor="middle" fill="#52525B" font-size="9.5">Redirect &amp; customer completes pay</text>
+<rect x="1172" y="834" width="216" height="44" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="1280.0" y="845.8" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Verify Payment</text>
+<text x="1280.0" y="858.8" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Server-Side (NardoPay)</text>
+<text x="1280.0" y="873.8" text-anchor="middle" fill="#52525B" font-size="9.5">Return/Track/Admin (no HTTP webhook)</text>
+<polygon points="1084.0,892 1174,917.0 1084.0,942 994,917.0" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+<text x="1084.0" y="914.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Was Payment</text>
+<text x="1084.0" y="927.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Verified?</text>
+<rect x="704" y="948" width="214" height="46" rx="5" fill="#ECFDF5" stroke="#16A34A" stroke-width="1.5"/>
+<text x="811.0" y="968.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Set payment_status = Paid</text>
+<text x="811.0" y="981.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">&amp; order_status = Processing</text>
+<rect x="978" y="948" width="212" height="46" rx="5" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="1084.0" y="960.8" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Keep Order</text>
+<text x="1084.0" y="973.8" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Awaiting Payment</text>
+<text x="1084.0" y="988.8" text-anchor="middle" fill="#52525B" font-size="9.5">Unpaid until NardoPay confirms</text>
+<rect x="1206" y="948" width="186" height="46" rx="5" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+<text x="1299.0" y="960.8" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Cancel Order &amp; Restore</text>
+<text x="1299.0" y="973.8" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">Reserved Stock</text>
+<text x="1299.0" y="988.8" text-anchor="middle" fill="#52525B" font-size="9.5">Failed / Cancelled / Expired</text>
+<rect x="554" y="1026" width="340" height="54" rx="27.0" fill="#FFFBEB" stroke="#F5A623" stroke-width="1.6"/>
+<text x="724.0" y="1049.8" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">Order Available for Administrative Management</text>
+<text x="724.0" y="1065.8" text-anchor="middle" fill="#52525B" font-size="9.5">End of Customer Checkout Flow · Ready for Dispatch / Payment Confirmation</text>
+<rect x="1482" y="148" width="258" height="60" rx="30.0" fill="#18181B" stroke="#F5A623" stroke-width="1.6"/>
+<text x="1611.0" y="168.5" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">1. Administrator Login</text>
+<text x="1611.0" y="184.5" text-anchor="middle" fill="#D4D4D8" font-size="9.5">backoffice.php / #admin</text>
+<text x="1611.0" y="197.0" text-anchor="middle" fill="#D4D4D8" font-size="9.5">Active admin account &amp; CSRF check</text>
+<rect x="1482" y="240" width="258" height="58" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="1611.0" y="265.8" text-anchor="middle" fill="#18181B" font-size="11" font-weight="bold">2. Access Back-Office Dashboard</text>
+<text x="1611.0" y="281.8" text-anchor="middle" fill="#52525B" font-size="9.5">Role-verified administrative workspace</text>
+<rect x="1502" y="338" width="246" height="76" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="1625.0" y="366.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">3. Manage Products &amp; Inventory</text>
+<text x="1625.0" y="381.0" text-anchor="middle" fill="#52525B" font-size="9.5">Add/edit products, prices, variants,</text>
+<text x="1625.0" y="393.5" text-anchor="middle" fill="#52525B" font-size="9.5">stock &amp; upload images</text>
+<rect x="1502" y="444" width="246" height="98" rx="5" fill="#ECFDF5" stroke="#16A34A" stroke-width="1.5"/>
+<text x="1625.0" y="476.8" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">4. Manage Orders &amp; Payments</text>
+<text x="1625.0" y="491.8" text-anchor="middle" fill="#52525B" font-size="9.5">Update order_status &amp; payment_status.</text>
+<text x="1625.0" y="504.2" text-anchor="middle" fill="#52525B" font-size="9.5">Note: Manual admin cancellation</text>
+<text x="1625.0" y="516.8" text-anchor="middle" fill="#52525B" font-size="9.5">does NOT auto-restore stock.</text>
+<rect x="1502" y="572" width="246" height="76" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="1625.0" y="600.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">5. Manage Customer Accounts</text>
+<text x="1625.0" y="615.0" text-anchor="middle" fill="#52525B" font-size="9.5">View users, switch role,</text>
+<text x="1625.0" y="627.5" text-anchor="middle" fill="#52525B" font-size="9.5">activate / deactivate or delete</text>
+<rect x="1502" y="678" width="246" height="76" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="1625.0" y="706.0" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">6. View Sales Reports</text>
+<text x="1625.0" y="721.0" text-anchor="middle" fill="#52525B" font-size="9.5">Revenue totals, order metrics,</text>
+<text x="1625.0" y="733.5" text-anchor="middle" fill="#52525B" font-size="9.5">SKU stock &amp; low-stock alerts</text>
+<rect x="1502" y="784" width="246" height="82" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="1625.0" y="808.5" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">7. Manage Website Settings</text>
+<text x="1625.0" y="821.5" text-anchor="middle" fill="#18181B" font-size="10" font-weight="bold">&amp; Coupons</text>
+<text x="1625.0" y="836.5" text-anchor="middle" fill="#52525B" font-size="9.5">Hero/banners, contact links,</text>
+<text x="1625.0" y="849.0" text-anchor="middle" fill="#52525B" font-size="9.5">coupon codes &amp; free delivery rules</text>
+<rect x="1502" y="908" width="246" height="60" rx="30.0" fill="#18181B" stroke="#F5A623" stroke-width="1.6"/>
+<text x="1625.0" y="934.2" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="bold">Fulfilment &amp; Store Control Complete</text>
+<text x="1625.0" y="949.2" text-anchor="middle" fill="#D4D4D8" font-size="9.5">Changes saved to MySQL &amp; Storefront</text>
+<rect x="28" y="1134" width="510" height="114" rx="6" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.5"/>
+<text x="40" y="1154" fill="#18181B" font-size="11" font-weight="bold">Notation &amp; Colour Legend</text>
+<text x="40" y="1171" fill="#3F3F46" font-size="10">• Rounded Box: Start / End / External Service (Purple = NardoPay)</text>
+<text x="40" y="1186" fill="#3F3F46" font-size="10">• Blue Rectangle: System Process   • Amber Diamond: Decision Branch</text>
+<text x="40" y="1201" fill="#3F3F46" font-size="10">• Green Box: Successful Completion   • Red Box: Error / Cancelled + Stock Restore</text>
+<text x="40" y="1216" fill="#3F3F46" font-size="10">• Cylinder: MySQL / MariaDB Persistence Layer (Solid = Flow, Dashed = DB Read/Write)</text>
+<path d="M 596 1138 L 596 1236 A 280.0 14 0 0 0 1156 1236 L 1156 1138 Z" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.8"/>
+<ellipse cx="876.0" cy="1138" rx="280.0" ry="14" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.8"/>
+<text x="876.0" y="1182.0" text-anchor="middle" fill="#18181B" font-size="12" font-weight="bold">AU Electronics Database (MySQL / MariaDB)</text>
+<text x="876.0" y="1199.0" text-anchor="middle" fill="#52525B" font-size="9.5">Products, Orders, Customers, Users, Payments and Settings</text>
+<text x="876.0" y="1211.5" text-anchor="middle" fill="#52525B" font-size="9.5">(Tables: au_products, au_orders, au_order_items, au_users, au_site_settings, au_login_attempts)</text>
+<rect x="1212" y="1134" width="560" height="114" rx="6" fill="#FFFBEB" stroke="#F5A623" stroke-width="1.5"/>
+<text x="1224" y="1154" fill="#18181B" font-size="11" font-weight="bold">Verified System Rules &amp; HTTP Deployment Constraints</text>
+<text x="1224" y="1171" fill="#3F3F46" font-size="10">• Prices, fees &amp; stock validated server-side; stock deducted at order creation.</text>
+<text x="1224" y="1186" fill="#3F3F46" font-size="10">• NardoPay verified server-side via session lookup on return, tracking &amp; admin view.</text>
+<text x="1224" y="1201" fill="#3F3F46" font-size="10">• HTTP deployment (school server): NardoPay HTTPS webhooks are inactive.</text>
+<text x="1224" y="1216" fill="#3F3F46" font-size="10">• Payment channels: Cash on Delivery &amp; NardoPay (MoMo / Card) — no Airtel Money.</text>
+<rect x="282.3" y="207.0" width="115.4" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="340.0" y="218.5" text-anchor="middle" fill="#2563EB" font-size="10" font-weight="bold">Signed-In / Guest</text>
+<rect x="185.8" y="267.0" width="84.4" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="228.0" y="278.5" text-anchor="middle" fill="#64748B" font-size="10" font-weight="bold">Auth Session</text>
+<rect x="446.6" y="126.0" width="96.8" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="495.0" y="137.5" text-anchor="middle" fill="#2563EB" font-size="10" font-weight="bold">Add Saved Item</text>
+<rect x="260.6" y="1093.0" width="158.8" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="340.0" y="1104.5" text-anchor="middle" fill="#0284C7" font-size="10" font-weight="bold">Read/Write User &amp; Orders</text>
+<rect x="176.8" y="1065.0" width="146.4" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="250.0" y="1076.5" text-anchor="middle" fill="#0284C7" font-size="10" font-weight="bold">Read Order &amp; Reconcile</text>
+<rect x="718.0" y="387.0" width="24.0" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="730.0" y="398.5" text-anchor="middle" fill="#DC2626" font-size="10" font-weight="bold">No</text>
+<rect x="903.7" y="443.0" width="28.6" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="918.0" y="454.5" text-anchor="middle" fill="#16A34A" font-size="10" font-weight="bold">Yes</text>
+<rect x="718.0" y="547.0" width="24.0" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="730.0" y="558.5" text-anchor="middle" fill="#DC2626" font-size="10" font-weight="bold">No</text>
+<rect x="903.7" y="601.0" width="28.6" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="918.0" y="612.5" text-anchor="middle" fill="#16A34A" font-size="10" font-weight="bold">Yes</text>
+<rect x="583.4" y="749.0" width="109.2" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="638.0" y="760.5" text-anchor="middle" fill="#334155" font-size="10" font-weight="bold">Cash on Delivery</text>
+<rect x="1040.2" y="757.0" width="59.6" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="1070.0" y="768.5" text-anchor="middle" fill="#6B21A8" font-size="10" font-weight="bold">NardoPay</text>
+<rect x="877.7" y="896.0" width="28.6" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="892.0" y="907.5" text-anchor="middle" fill="#16A34A" font-size="10" font-weight="bold">Yes</text>
+<rect x="1041.8" y="929.0" width="84.4" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="1084.0" y="940.5" text-anchor="middle" fill="#D97706" font-size="10" font-weight="bold">No / Pending</text>
+<rect x="1206.2" y="927.0" width="183.6" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="1298.0" y="938.5" text-anchor="middle" fill="#DC2626" font-size="10" font-weight="bold">Failed / Cancelled / Expired</text>
+<rect x="1055.8" y="1031.0" width="208.4" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="1160.0" y="1042.5" text-anchor="middle" fill="#F5A623" font-size="10" font-weight="bold">Order Ready for Admin Management</text>
+<rect x="1186.1" y="471.0" width="127.8" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="1250.0" y="482.5" text-anchor="middle" fill="#0284C7" font-size="10" font-weight="bold">Read Prices &amp; Stock</text>
+<rect x="1149.4" y="685.0" width="171.2" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="1235.0" y="696.5" text-anchor="middle" fill="#0284C7" font-size="10" font-weight="bold">Write Order &amp; Deduct Stock</text>
+<rect x="1134.7" y="1085.0" width="90.6" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="1180.0" y="1096.5" text-anchor="middle" fill="#DC2626" font-size="10" font-weight="bold">Restore Stock</text>
+<rect x="1257.2" y="1095.0" width="245.6" height="15" rx="3" fill="#FFFFFF" fill-opacity="0.94" stroke="none"/>
+<text x="1380.0" y="1106.5" text-anchor="middle" fill="#0284C7" font-size="10" font-weight="bold">CRUD Products, Orders, Users, Settings</text>
+</svg>
