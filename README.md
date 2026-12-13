@@ -7,18 +7,19 @@
 
 ---
 
-## Live Demo (temporary)
+## Live Demos Links
 
-> **Notice:** This live version runs on the **Ashesi University school server** as part of a course project. It is **temporary** and may go offline at any time, **at most about 3 months** after launch (December 2026), when the course ends. After that, the school server account may be closed or reassigned for other use.
+> **Notice:** This live version runs on the **Ashesi University school server** as part of a course project. It is **temporary** and may go offline at any time, **at most about 3 months** after live launch (December 2026), when the course ends. After that, the school server account may be closed or reassigned for other use.
 
 | | Link |
 |---|---|
 | **Storefront** | http://169.239.251.102:442/~kwizera.olivier/ |
 | **Back office (staff only)** | http://169.239.251.102:442/~kwizera.olivier/backoffice.php |
+|**Youtube Link(Video Demo):** |https://youtu.be/dlJ45mJKeVc?si=P8s9Yfwr5UI_3fKH            |
 
 - The back office needs a staff account. Login details are not shared here.
 - The school server uses plain HTTP (no HTTPS), so it is meant for demonstration, not long-term business use.
-- **Future hosting and updates** depend on an agreement between the developer and AU Electronics. Any move to a permanent server or domain will be announced in this README.
+- **Future hosting and updates** will depend on an agreement between the developer and AU Electronics. Any move to a permanent server or domain will be updated in this README.
 
 ---
 
@@ -53,10 +54,9 @@ This platform provides:
 ## Live Server Setup
 1. Import `deploy/au_electronics_live.sql` into the server database. All tables start with `au_`, so they can share a database with other projects.
 2. Copy `api/config.sample.php` to `api/config.local.php` on the server and fill in the database details. With this file present the store uses MySQL only, and shows an error rather than accepting an order it cannot save.
-3. Do not upload `api/setup_db.php`, `deploy/`, or the local `api/data/store.json`.
 
 ## Online Payments (NardoPay)
-NardoPay checkout is created per order in RWF and supports Visa, Mastercard, and MTN MoMo for Rwanda. Set these in `api/config.local.php`, or as the environment variables `NARDOPAY_API_KEY` and `NARDOPAY_PUBLIC_URL`:
+NardoPay checkout is created per order in RWF and supports Visa, Mastercard, and MTN MoMo and Airtel for Rwanda. Set these in `api/config.local.php`, or as the environment variables `NARDOPAY_API_KEY` and `NARDOPAY_PUBLIC_URL`:
 
 - `nardopay_api_key`: secret key from NardoPay Developers > API keys.
 - `public_url`: public base URL of this storefront, without a trailing slash.
