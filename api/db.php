@@ -1,4 +1,8 @@
 <?php
+/*
+ * AI assistance: AI assisted with database connection setup and the supporting
+ * database operations used by order and payment processing.
+ */
 // AU Electronics - Database Connection, Auto-Migration & Hybrid Storage Layer
 require_once __DIR__ . '/security.php';
 // The store runs on Kigali time (UTC+2, no daylight saving) in both PHP and MySQL.

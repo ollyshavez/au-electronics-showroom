@@ -1,4 +1,9 @@
 <?php
+/*
+ * AI assistance: AI assisted with database transaction logic, product stock
+ * validation, concurrent order handling, and order/payment-status updates
+ * implemented in this file.
+ */
 // AU Electronics - Orders & Checkout API Endpoint
 require_once __DIR__ . '/db.php';
 require_once __DIR__ . '/nardopay.php';

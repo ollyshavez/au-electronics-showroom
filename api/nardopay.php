@@ -1,4 +1,9 @@
 <?php
+/*
+ * AI assistance: AI assisted with NardoPay payment verification and reconciliation,
+ * order-status transitions, failed/cancelled/expired payment handling, and
+ * restoring reserved stock in this file.
+ */
 // NardoPay client and order settlement, shared by payments.php and orders.php.
 // The API key stays on the server: environment variable or config.local.php.
 

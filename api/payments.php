@@ -1,4 +1,9 @@
 <?php
+/*
+ * AI assistance: AI assisted with troubleshooting the NardoPay integration,
+ * including checkout-session creation, server-side verification, payment-status
+ * handling, and failed, cancelled or expired transactions in this file.
+ */
 // NardoPay order checkout and server-to-server payment confirmation.
 // The payment webhook is called by NardoPay's server, not by a browser, so it cannot carry
 // a CSRF token. It is safe to exempt: it only triggers a server-side lookup with our API key.
