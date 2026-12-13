@@ -120,7 +120,8 @@ if ($sessionId !== '') {
         payment_json(502, ['status' => 'error', 'message' => 'NardoPay is still checking this payment. If you already paid, do not pay again. Otherwise try again in a minute.']);
     }
 } else {
-    $phone = preg_replace('/\D+/', '', (string)($order['payment_phone'] ?? $order['customer_phone']));
+    $rawPhone = trim((string)($order['payment_phone'] ?? '')) ?: trim((string)($order['customer_phone'] ?? ''));
+    $phone = preg_replace('/\D+/', '', $rawPhone);
     if (strpos($phone, '250') === 0) $phone = '+' . $phone;
     elseif (strpos($phone, '0') === 0) $phone = '+250' . substr($phone, 1);
     $customer = ['email' => $order['customer_email'], 'name' => $order['customer_name']];
