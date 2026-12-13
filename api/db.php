@@ -411,7 +411,7 @@ if ($use_mysql && $conn) {
         $coupon_settings = $coupon_row && ($row = $coupon_row->fetch_assoc()) ? json_decode($row['setting_value'], true) : null;
         if (is_array($coupon_settings)) {
             $coupon_settings['coupons'] = array_values(is_array($coupon_settings['coupons'] ?? null) ? $coupon_settings['coupons'] : []);
-            $coupon_settings['coupons'][] = ['code' => 'HOLIDAY', 'type' => 'percent', 'value' => 99, 'active' => true, 'product_id' => 'fengqi-cc10-magsafe', 'free_delivery' => true];
+            $coupon_settings['coupons'][] = ['code' => 'HOLIDAY', 'type' => 'percent', 'value' => 90, 'active' => true, 'product_id' => 'fengqi-cc10-magsafe', 'free_delivery' => true];
             $coupon_json = json_encode($coupon_settings, JSON_UNESCAPED_SLASHES);
             $coupon_stmt = $conn->prepare("UPDATE `au_site_settings` SET `setting_value` = ? WHERE `setting_key` = 'storefront'");
             $coupon_stmt->bind_param('s', $coupon_json);
@@ -439,6 +439,27 @@ if ($use_mysql && $conn) {
             $fd_saved = $fd_stmt->execute();
         }
         if (!$fd_saved) $conn->query("DELETE FROM `au_app_migrations` WHERE `migration_key` = '20261212_holiday_coupon'");
+    }
+
+    // Set the HOLIDAY coupon back to 90% once; later edits in the admin panel are kept.
+    if ($conn->query("INSERT IGNORE INTO `au_app_migrations` (`migration_key`) VALUES ('20261213_holiday_90')") && $conn->affected_rows === 1) {
+        $conn->query("ALTER TABLE `au_orders` MODIFY `discount` INT DEFAULT 0, MODIFY `total_amount` INT NOT NULL");
+        $conn->query("DELETE FROM `au_app_migrations` WHERE `migration_key` = '20261213_holiday_9999_decimal'");
+        $h90_saved = false;
+        $h90_row = $conn->query("SELECT `setting_value` FROM `au_site_settings` WHERE `setting_key` = 'storefront' LIMIT 1");
+        $h90_settings = $h90_row && ($row = $h90_row->fetch_assoc()) ? json_decode($row['setting_value'], true) : null;
+        if (is_array($h90_settings)) {
+            foreach ($h90_settings['coupons'] ?? [] as $i => $h90_coupon) {
+                if (strtoupper((string)($h90_coupon['code'] ?? '')) === 'HOLIDAY') {
+                    $h90_settings['coupons'][$i]['value'] = 90;
+                }
+            }
+            $h90_json = json_encode($h90_settings, JSON_UNESCAPED_SLASHES);
+            $h90_stmt = $conn->prepare("UPDATE `au_site_settings` SET `setting_value` = ? WHERE `setting_key` = 'storefront'");
+            $h90_stmt->bind_param('s', $h90_json);
+            $h90_saved = $h90_stmt->execute();
+        }
+        if (!$h90_saved) $conn->query("DELETE FROM `au_app_migrations` WHERE `migration_key` = '20261213_holiday_90'");
     }
 
     // Remove records that were inserted by the old demo seeder.
